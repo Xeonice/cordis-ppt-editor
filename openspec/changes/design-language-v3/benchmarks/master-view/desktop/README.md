@@ -1,5 +1,21 @@
 # 母版视图标杆 · B 组（PowerPoint 幻灯片母版视图 / Keynote 编辑幻灯片版式）
 
+> 这里的第三方产品截图，版权和商标归各自的权利人，不在本仓库的 Apache-2.0 许可范围内。收录只为设计对照与评论，不表示任何厂商认可本项目，也不表示与本项目有关联。权利人可以要求从当前版本中删除。
+>
+> Copyright and trademarks in the third-party product screenshots here belong to their respective owners, and the screenshots are not covered by this repository's Apache-2.0 license. They are included only for design comparison and commentary and do not imply that any vendor endorses or is affiliated with this project. Rights holders may request their removal from the current version.
+>
+> 出处：本目录每张图的来源页、原图地址与检索日期记在 [`sources.json`](sources.json)。完整声明见 [`benchmarks/README.md`](../../README.md)。
+>
+> Microsoft PowerPoint：Used with permission from Microsoft.
+>
+> 其中 `ppt-04` 至 `ppt-07` 是 Microsoft 官方培训视频的截帧，视频画面不在 Microsoft 的截图许可之内，这四张只按设计对照与评论使用。
+>
+> `ppt-04` to `ppt-07` are frames from Microsoft training videos. Video footage is outside Microsoft's screenshot permission, so "Used with permission from Microsoft." does not cover these four images; they are included only for design comparison and commentary.
+>
+> Microsoft and PowerPoint are trademarks of the Microsoft group of companies.
+>
+> Keynote is a trademark of Apple Inc., registered in the U.S. and other countries and regions.
+
 > 2026-10-28 收集，变更 `design-language-v3`，摸底阶段。同目录 32 张图（PowerPoint 25 张、Keynote 7 张），逐张说明见 `sources.json`（字段：file / product / title / url / imageUrl / observed / usedFor / pixelSize / note / retrieved）。
 > 图片都是官方帮助或官方视频的原图：没有缩放，没有裁切。视频截帧按 1920×1080 原尺寸保存。只有 `ppt-15` 来自第三方，原因是官方没有这个画面；这张原图 2026-11-12 公开前已移除（目录现存 31 张），`sources.json` 里标 `removed`、出处与 observed 照旧。红框、箭头、说明文字都是原文档自带的标注，不属于界面。
 > 下文「对 v3」各条写的是 2026-10-28 收集时的规则与已拍板口径，出处写文档编号或 rulings 编号；母版视图改版之后，v3 的规则与已拍板口径见设计 03-26 与 rulings §4.25。本文只描述标杆，不改任何规则；涉及已拍板口径的地方都标了「需裁决」。

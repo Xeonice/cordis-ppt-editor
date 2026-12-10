@@ -19,4 +19,5 @@
 ## 4. 收尾
 
 - [x] 4.1 全部检查复跑，结果写入 docs-sync「检查结果」（依据：docs/80-process/03 §1；验证：全过或按棘轮通过）
-- [ ] 4.2 推送后核对 GitHub 在本分支识别出 Apache-2.0，用户要求推送时做（依据：rulings §4.28 RC-1；验证：`gh api 'repos/Xeonice/cordis-ppt-editor/license?ref=change/public-repo-compliance'` 返回的 `license.spdx_id` 为 `Apache-2.0`）
+- [x] 4.2 推送后核对 `LICENSE` 能被 GitHub 识别为 Apache-2.0（依据：rulings §4.28 RC-1；验证：GitHub 用 Licensee 把 `LICENSE` 与它收录的许可证模板比对；`gh api licenses/apache-2.0` 返回的模板正文与本分支的 `LICENSE` 只差首尾空行，其余 201 行逐字相同。原定的「读本分支的识别结果」做不到：带 `ref` 的许可证接口对本分支与 PR 引用都返回 404，见 docs-sync 偏差记录 2026-12-10）
+- [ ] 4.3 合入 main 后复核 GitHub 的识别结果，归档前做（依据：同上；验证：`gh api repos/Xeonice/cordis-ppt-editor/license` 返回的 `license.spdx_id` 为 `Apache-2.0`）

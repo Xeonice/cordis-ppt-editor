@@ -44,7 +44,7 @@ docs-sync 评审 2026-11-14 通过。确认的范围有三样：四份文档的�
 6. **提交与合入在用户要求时做。**
    - 提交前查 `debugger`，按内容拆成五组：四份文档的回写；变更容器；根许可文件；截图声明；忽略规则。
    - 推 `change/public-repo-compliance` 并开 PR，正文首行 `Change: public-repo-compliance`。
-   - 推送后用 `gh api` 读本分支的许可证识别结果，`spdx_id` 应为 `Apache-2.0`。
+   - 推送后把 `LICENSE` 与 GitHub 收录的 Apache-2.0 模板（`gh api licenses/apache-2.0`）比对；合入 main 后再用 `gh api` 读仓库的许可证识别结果，`spdx_id` 应为 `Apache-2.0`。推送后直接读本分支的识别结果做不到：带 `ref` 的许可证接口对本分支与 PR 引用都返回 404（2026-12-10 实测，见 docs-sync 偏差记录）。
    - 合并由用户做；按 RC-4，要在 `gate-enforcement` 进入文档步之前合入。
 
 ## Risks / Trade-offs

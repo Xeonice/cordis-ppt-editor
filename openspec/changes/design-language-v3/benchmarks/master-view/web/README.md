@@ -1,5 +1,19 @@
 # 母版视图标杆 · 网页产品（A 组）
 
+> 这里的第三方产品截图，版权和商标归各自的权利人，不在本仓库的 Apache-2.0 许可范围内。收录只为设计对照与评论，不表示任何厂商认可本项目，也不表示与本项目有关联。权利人可以要求从当前版本中删除。
+>
+> Copyright and trademarks in the third-party product screenshots here belong to their respective owners, and the screenshots are not covered by this repository's Apache-2.0 license. They are included only for design comparison and commentary and do not imply that any vendor endorses or is affiliated with this project. Rights holders may request their removal from the current version.
+>
+> 出处：本目录每张图的来源页、原图地址与检索日期记在 [`sources.json`](sources.json)。完整声明见 [`benchmarks/README.md`](../../README.md)。
+>
+> Canva（`canva-01` 至 `canva-04`）：The Canva trademark is owned by Canva. This publication is not endorsed, sponsored, or otherwise approved by Canva or its brands.
+>
+> Google 开发者文档（`gslides-13-api-placeholder-inheritance.png`，原页 [Pages, Page Elements, and Properties](https://developers.google.com/workspace/slides/api/concepts/page-elements)）：Portions of this page are reproduced from work created and shared by Google and used according to terms described in the Creative Commons 4.0 Attribution License.
+>
+> 上一段是 Google 要求附上的署名段，不表示这张图按 CC BY 4.0 授权，见完整声明。
+>
+> The Google attribution above does not mean that this image is licensed under CC BY 4.0: Google's site policies exclude images on its pages from that license unless specifically noted, and the source page does not note otherwise for this image. See the full notice.
+
 > 2026-10-28 · 变更 `design-language-v3`（L2）· 母版视图改版的摸底，只收集资料，没有改动样张与文档。
 > 范围：Google Slides 主题生成器（Theme builder / Edit theme）、Figma Slides 模板样式，并确认 Pitch、Canva 有没有版式编辑。PowerPoint 幻灯片母版、Keynote「编辑幻灯片版式」由 B 组另收。
 > 同目录 `sources.json` 收了 35 张图，逐张写了 observed（画面内容、栏宽、原文文案、进入与退出、继承与影响范围、选中态与强调色）。下文用文件名前缀引用，例如「gslides-03」。其中来自第三方教程站的 9 张（gslides-02、03、04、06、07、08、10、11、14）原图 2026-11-12 公开前已移除，`sources.json` 里这 9 条标 `removed`、出处与 observed 照旧，下文引用它们时只剩文字描述。

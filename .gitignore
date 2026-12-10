@@ -3,3 +3,17 @@ dist/
 .playwright-mcp/
 *.log
 .DS_Store
+# 机密与凭据（apps/web/.env.example 要入库，放行写在 .env.* 之后；*.env 管 compose 用的 server.env、web.env）
+.env
+.env.*
+!.env.example
+*.env
+.npmrc
+# Claude Code 本机文件（共享的 .claude/settings.json 照常入库）
+.claude/settings.local.json
+.claude/worktrees/
+# 会话记录
+*.jsonl
+# 本机工具产物
+__pycache__/
+*.bundle
